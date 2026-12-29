@@ -1,0 +1,94 @@
+{
+  "_meta": {
+    "name": "M53 Deterministic Wan 2.2 MoE I2V + RIFE 4.9 60fps Template",
+    "version": "0.2.0",
+    "license": "MIT",
+    "notes": "Sanitized ComfyUI API graph structure pairing locked-seed Wan 2.2 I2V synthesis with RIFE 4.9 interpolation. Replace model filenames with your local or cloud pod checkpoint names."
+  },
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "plates/SC02_SH01_keyframe_start.png"
+    },
+    "_comment": "Deterministic keyframe or coded 3D pre-vis guide plate"
+  },
+  "2": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "wan2.2_i2v_high_noise_14B_fp16.safetensors",
+      "weight_dtype": "fp8_e4m3fn"
+    }
+  },
+  "3": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "type": "wan"
+    }
+  },
+  "4": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "wan_2.1_vae.safetensors"
+    }
+  },
+  "5": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": ["3", 0],
+      "text": "35mm anamorphic cinema lens, soft natural film grain, locked continuity lighting, subtle camera push-in, zero text artifacts"
+    }
+  },
+  "6": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": ["3", 0],
+      "text": "warped faces, flickering typography, extra limbs, oversaturated neon plastic, watermarks"
+    }
+  },
+  "7": {
+    "class_type": "WanImageToVideo",
+    "inputs": {
+      "positive": ["5", 0],
+      "negative": ["6", 0],
+      "vae": ["4", 0],
+      "start_image": ["1", 0],
+      "width": 1280,
+      "height": 720,
+      "length": 81,
+      "batch_size": 1
+    }
+  },
+  "8": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": ["2", 0],
+      "positive": ["7", 0],
+      "negative": ["7", 1],
+      "latent_image": ["7", 2],
+      "seed": 530003,
+      "steps": 24,
+      "cfg": 5.5,
+      "sampler_name": "uni_pc",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "9": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": ["8", 0],
+      "vae": ["4", 0]
+    }
+  },
+  "10": {
+    "class_type": "RIFE VFI",
+    "inputs": {
+      "frames": ["9", 0],
+      "ckpt_name": "rife49.pth",
+      "multiplier": 2,
+      "fast_mode": true,
+      "ensemble": false
+    }
+  }
+}

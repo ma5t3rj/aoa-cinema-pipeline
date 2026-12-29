@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" width="960" height="270">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#090e13"/><stop offset="100%" stop-color="#101b22"/></linearGradient></defs>
+<rect width="960" height="270" rx="16" fill="url(#bg)" stroke="#1e3138" stroke-width="2"/>
+<text x="36" y="42" fill="#38bdf8" font-family="Consolas,monospace" font-size="13" font-weight="bold">M53 STUDIOS // OPEN-SOURCE CONTINUITY & RENDER ARCHITECTURE</text>
+<text x="36" y="72" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="800">AGE OF ABUNDANCE — DETERMINISTIC CODED-3D TO 4K AI CINEMA PIPELINE</text>
+<rect x="38" y="104" width="200" height="130" rx="12" fill="#0d171d" stroke="#10b981" stroke-width="2"/>
+<text x="52" y="130" fill="#10b981" font-family="Consolas,monospace" font-size="12" font-weight="bold">01 // LEDGER</text>
+<text x="52" y="158" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">Continuity JSON</text>
+<text x="52" y="186" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="12">Strict shot/seed schema</text>
+<text x="52" y="206" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="12">Automated CI validation</text>
+<line x1="243" y1="169" x2="259" y2="169" stroke="#10b981" stroke-width="2.5"/>
+<polygon points="261,169 254,164 254,174" fill="#10b981"/>
+<rect x="266" y="104" width="200" height="130" rx="12" fill="#0d171d" stroke="#38bdf8" stroke-width="2"/>
+<text x="280" y="130" fill="#38bdf8" font-family="Consolas,monospace" font-size="12" font-weight="bold">02 // 3D CODE</text>
+<text x="280" y="158" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">Engine Blocking</text>
+<text x="280" y="186" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="12">Three.js / Godot / CAD</text>
+<text x="280" y="206" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="12">Native Z-Depth + Normals</text>
+<line x1="471" y1="169" x2="487" y2="169" stroke="#10b981" stroke-width="2.5"/>
+<polygon points="489,169 482,164 482,174" fill="#10b981"/>
+<rect x="494" y="104" width="200" height="130" rx="12" fill="#0d171d" stroke="#f59e0b" stroke-width="2"/>
+<text x="508" y="130" fill="#f59e0b" font-family="Consolas,monospace" font-size="12" font-weight="bold">03 // RENDER</text>
+<text x="508" y="158" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">Wan 2.2 VACE</text>
+<text x="508" y="186" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="12">Zero-drift motion lock</text>
+<text x="508" y="206" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="12">Stylized LoRA 4K passes</text>
+<line x1="699" y1="169" x2="715" y2="169" stroke="#10b981" stroke-width="2.5"/>
+<polygon points="717,169 710,164 710,174" fill="#10b981"/>
+<rect x="722" y="104" width="200" height="130" rx="12" fill="#0d171d" stroke="#a855f7" stroke-width="2"/>
+<text x="736" y="130" fill="#a855f7" font-family="Consolas,monospace" font-size="12" font-weight="bold">04 // MASTER</text>
+<text x="736" y="158" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">HUD & -14 LUFS</text>
+<text x="736" y="186" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="12">Procedural crisp text</text>
+<text x="736" y="206" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="12">Broadcast audio master</text>
+</svg>

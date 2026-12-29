@@ -1,0 +1,34 @@
+{
+  "project_id": "M53_OPEN_EXAMPLE_01",
+  "master_fps": 60,
+  "target_loudness_lufs": -14.0,
+  "shots": [
+    {
+      "shot_id": "SC01_SH01",
+      "route": "pure_code_plate",
+      "duration_sec": 2.0,
+      "seed": 530001,
+      "resolution": "3840x2160",
+      "audio_stem": "stems/sc01_sh01_vo.wav",
+      "notes": "Seamless white-void opener rendered deterministically in Python/Pillow ($0 GPU cost)."
+    },
+    {
+      "shot_id": "SC01_SH02",
+      "route": "hybrid_overlay_composite",
+      "duration_sec": 5.5,
+      "seed": 530002,
+      "resolution": "3840x2160",
+      "audio_stem": "stems/sc01_sh02_vo.wav",
+      "notes": "Procedural 4K neon ledger HUD composited over character plate with damped pendulum easing."
+    },
+    {
+      "shot_id": "SC02_SH01",
+      "route": "image_to_video_gpu",
+      "duration_sec": 4.0,
+      "seed": 530003,
+      "resolution": "3840x2160",
+      "audio_stem": "stems/sc02_sh01_vo.wav",
+      "notes": "Cloud GPU I2V pass (Wan 2.2 MoE + RIFE 4.9 60fps interpolation) with locked seed."
+    }
+  ]
+}
